@@ -12,7 +12,6 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       ai-agentic-commerce
- * Domain Path:       /languages
  * WC requires at least: 7.0
  * WC tested up to:   11.3
  *
@@ -46,7 +45,7 @@ function aacf_boot() {
 		return;
 	}
 
-	load_plugin_textdomain( 'ai-agentic-commerce', false, dirname( plugin_basename( AACF_FILE ) ) . '/languages' );
+	// WP.org 自动加载翻译；无需手动 load_plugin_textdomain。
 
 	foreach (
 		array(
